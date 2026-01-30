@@ -1,0 +1,96 @@
+api_keys:
+  apollo: ${APOLLO_API_KEY}
+  clearbit: ${CLEARBIT_API_KEY}
+  zoominfo: ${ZOOMINFO_API_KEY}
+  hunter: ${HUNTER_API_KEY}
+  prospeo: ${PROSPEO_API_KEY}
+  dropcontact: ${DROPCONTACT_API_KEY}
+  zerobounce: ${ZEROBOUNCE_API_KEY}
+  hubspot: ${HUBSPOT_API_KEY}
+  openai: ${OPENAI_API_KEY}
+
+waterfall:
+  company:
+    - apollo
+    - clearbit
+    - zoominfo
+  contact:
+    - apollo
+    - hunter
+    - prospeo
+    - dropcontact
+
+scoring:
+  icp:
+    industries:
+      - SaaS
+      - Technology
+      - E-commerce
+      - Software
+      - Information Technology
+    min_revenue: 1000000
+    max_revenue: 100000000
+    min_employees: 50
+    max_employees: 1000
+    required_tech:
+      - Salesforce
+      - HubSpot
+      - Marketo
+      - Segment
+      - Mixpanel
+  weights:
+    industry_match: 30
+    revenue_fit: 25
+    employee_fit: 20
+    tech_match: 25
+  intent_bonus:
+    recent_funding: 15
+    hiring_signals: 10
+    job_posting_match: 10
+
+segments:
+  high_touch: 80
+  standard: 50
+  # Below 50 = nurture
+
+rate_limits:
+  apollo:
+    requests_per_minute: 100
+  clearbit:
+    requests_per_minute: 600
+  zoominfo:
+    requests_per_minute: 100
+  hunter:
+    requests_per_minute: 100
+  prospeo:
+    requests_per_minute: 100
+  dropcontact:
+    requests_per_minute: 50
+  zerobounce:
+    requests_per_minute: 100
+  hubspot:
+    requests_per_minute: 100
+  openai:
+    requests_per_minute: 60
+
+hubspot:
+  create_companies: true
+  create_contacts: true
+  custom_properties:
+    contact:
+      - enrichment_score
+      - enrichment_segment
+      - enrichment_source
+      - ai_icebreaker
+      - linkedin_url
+      - verified_email
+    company:
+      - enrichment_source
+      - tech_stack
+      - funding_stage
+      - employee_count_range
+
+ai:
+  model: gpt-4-turbo-preview
+  max_tokens: 1000
+  temperature: 0.7
