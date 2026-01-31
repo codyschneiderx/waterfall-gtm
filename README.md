@@ -1,3 +1,22 @@
+# Sign up for [Graphed.com](https://graphed.com)
+
+## AI Data Analyst for GTM Teams
+
+Get the insights your GTM team needs to grow your business faster. No technical skills required. Up and running in a day.
+
+[![Graphed.com Screenshot](assets/graphed-screenshot.png)](https://graphed.com)
+
+## Your Full Stack AI Data Analyst
+
+- Managed data pipeline and warehouse
+- Ontology (semantic layer / knowledge graph)
+- Data visualization / analytics notebooks
+    - Build charts, dashboards, reports and ask your data questions
+
+Get started for free - [Graphed.com](https://graphed.com)
+
+---
+
 # Waterfall GTM
 
 A Python-based lead enrichment system that cascades through multiple data providers, applies AI personalization, scores leads, and syncs to HubSpot.
